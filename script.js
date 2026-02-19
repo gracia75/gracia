@@ -1,1 +1,1 @@
-consol.e.loggdfg
+console.log(50)
